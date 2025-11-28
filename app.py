@@ -59,7 +59,7 @@ with left:
         
 
         # --- Wyświetl aktualny DataFrame ---
-        st.subheader("Aktualne dane po transformacjach")
+        st.subheader("Wczytane dane (aby zobaczyć przetworzone dane pobierz plik u dołu)")
         st.dataframe(st.session_state.df.head(1000).style.set_properties(**{'background-color': '#fafafa', 'color': '#333'}))
 
         # --- Usuń duplikaty ---
